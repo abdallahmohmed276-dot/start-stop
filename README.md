@@ -12,7 +12,13 @@ The second image is the screen bitmap as stored inside `hmi/start-stop.dpa`, 164
 
 ## Ladder
 
-This repository has no screenshot of the ladder. The program itself is inside `program/start-stop.isp`, so open that project in Delta ISPSoft to read the logic.
+![Ladder program](images/ladder.jpg)
+
+Screenshot of the program in Delta ISPSoft (title bar `START_STOP - Delta ISPSoft`), with the Delta DOP-107BV emulator running beside it showing the green and red pushbuttons and the motor. One network is visible:
+
+- `START` (`M0`) is in parallel with a `MOTOR` (`Y0`) contact - the seal-in - and in series with `STOP` (`M1`), driving the `MOTOR` (`Y0`) coil.
+
+The addresses and device names are as shown in the screenshot; the symbol table in it is empty.
 
 ## Files
 
@@ -23,6 +29,7 @@ This repository has no screenshot of the ladder. The program itself is inside `p
 | `hmi/start-stop.dpa` | The Delta DOPSoft HMI screen file. It is stored as a 164 x 98 pixel, 24-bit bitmap. | Delta DOPSoft; the bitmap itself also opens in any image viewer that reads BMP. |
 | `images/hmi-screen-full.jpg` | Screenshot of the screen inside Delta DOPSoft. | Any image viewer. |
 | `images/hmi-screen.png` | PNG copy of the screen, extracted from `hmi/start-stop.dpa`, 164 x 98 pixels. | Any image viewer. |
+| `images/ladder.jpg` | Screenshot of the ladder program in Delta ISPSoft. | Any image viewer. |
 
 ## Notes
 
